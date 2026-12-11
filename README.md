@@ -1,28 +1,33 @@
 # Hi, I'm Andrew Antoshkin
 
-**Product Design Engineer** — design systems, AI-driven tooling, and infrastructure where design meets code.
+**Design Engineer** — design systems, interactive prototypes, and AI tooling where design meets code.
 
-Currently leading **MDS**, a unified B2B design system at [Yandex Market](https://market.yandex.ru) (shadcn/React, tokens, Figma plugin for audits, 20+ teams migrated). Previously built and scaled **Pulse UI** design system at [Sber](https://www.sber.ru) — governance, tokens, DesignOps for 40+ products, adoption ↑ 60%.
+Currently lead design systems designer at **Yandex HR Tech** — owning component libraries, token architecture, documentation, and machine-readable specs for AI coding agents. Previously built and scaled **Pulse UI** at **Sber** across 65+ product services (shared tokens, Design Gate, contribution workflow — 60% adoption, 81% CSI), and designed products at **Otkritie Broker** and **MTS**.
 
 ## Open Source
 
 | Project | Description |
 |---|---|
-| [ds-health](https://antoshkin.tech/ds-health/) | Web tool — paste a live site URL, get a visual report on your design system's health |
-| [figma-to-design-md](https://antoshkin.tech/figma-to-design-md/) | CLI — extracts variables, styles & components from Figma API, generates markdown specs for AI agents |
-| [design-system-ai-starter](https://antoshkin.tech/design-system-ai-starter/) | CLI for generating AI-readable design system specs from existing tokens (CSS/JSON) |
-| [spektr](https://antoshkin.tech/spektr) | React component — Alt+hover any element to inspect spacing, typography & colors like Figma Inspect |
-| [ds-lint](https://antoshkin.tech/ds-lint/) | CLI scanner — finds hardcoded colors, spacings & fonts in code and suggests DS token replacements |
-| [ds-coverage](https://antoshkin.tech/ds-coverage/) | CLI for measuring DS adoption — which components are used, which aren't, where duplicates live |
+| [ds-eval](https://github.com/AndrewAntoshkin/ds-eval) | Benchmark measuring whether AI coding agents actually follow your design system |
+| [figma-to-design-md](https://github.com/AndrewAntoshkin/figma-to-design-md) | CLI that exports Figma variables, styles, and components into Markdown specs for agents |
+| [ds-lint](https://github.com/AndrewAntoshkin/ds-lint) | Static scanner catching hardcoded colors, spacing, type, and radii and suggesting tokens |
+| [ds-coverage](https://github.com/AndrewAntoshkin/ds-coverage) | Maps real component imports across a codebase and flags local duplicates |
+| [ds-health](https://github.com/AndrewAntoshkin/ds-health) | Web tool analyzing live websites for design-system consistency and token drift |
+| [spektr](https://github.com/AndrewAntoshkin/spektr) | React spec overlay — Alt+hover any element to inspect spacing, typography, and colors |
+| [ds-context](https://github.com/AndrewAntoshkin/ds-context) | Compiles a local design-system folder into a compact context pack for coding agents |
+| [ui-repair](https://github.com/AndrewAntoshkin/ui-repair) | Applies deterministic design-system token and component repairs to UI code |
+| [prompt-regress](https://github.com/AndrewAntoshkin/prompt-regress) | Diffs recorded UI-eval runs between prompt versions to catch regressions |
+| [design-system-ai-starter](https://github.com/AndrewAntoshkin/design-system-ai-starter) | Starter kit and CLI for making existing design systems readable by AI agents |
 
 ## Awards
 
-- **Red Dot** ×2 — Mobile Design & User Experience  
-- **iF Design Award** — User Experience  
-- **Best For Life Design** ×2 — Best HR Platform  
+- **Red Dot** ×2 — Mobile Design & User Experience
+- **iF Design Award** — User Experience
+- **Best For Life Design** ×2 — Best HR Platform
 - **InterComm Award** — Best Tool for HR Specialists
 
 ## Get in touch
 
-- Site: [antoshkin.tech](https://antoshkin.tech)  
-- Channel: [@aiantoshkin](https://t.me/aiantoshkin)
+- Site & UI Lab: [antoshkin.tech](https://antoshkin.tech)
+- Telegram: [@andrewaitken](https://t.me/andrewaitken) · Channel: [@aiantoshkin](https://t.me/aiantoshkin)
+- Email: [andrew.antoshkin@gmail.com](mailto:andrew.antoshkin@gmail.com)
