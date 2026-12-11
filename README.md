@@ -6,18 +6,17 @@ Currently lead design systems designer at **Yandex HR Tech** — owning componen
 
 ## Open Source
 
+A focused suite of tools closing the design-system loop for humans and AI coding agents:
+
 | Project | Description |
 |---|---|
-| [ds-eval](https://github.com/AndrewAntoshkin/ds-eval) | Benchmark measuring whether AI coding agents actually follow your design system |
-| [figma-to-design-md](https://github.com/AndrewAntoshkin/figma-to-design-md) | CLI that exports Figma variables, styles, and components into Markdown specs for agents |
-| [ds-lint](https://github.com/AndrewAntoshkin/ds-lint) | Static scanner catching hardcoded colors, spacing, type, and radii and suggesting tokens |
-| [ds-coverage](https://github.com/AndrewAntoshkin/ds-coverage) | Maps real component imports across a codebase and flags local duplicates |
-| [ds-health](https://github.com/AndrewAntoshkin/ds-health) | Web tool analyzing live websites for design-system consistency and token drift |
-| [spektr](https://github.com/AndrewAntoshkin/spektr) | React spec overlay — Alt+hover any element to inspect spacing, typography, and colors |
-| [ds-context](https://github.com/AndrewAntoshkin/ds-context) | Compiles a local design-system folder into a compact context pack for coding agents |
-| [ui-repair](https://github.com/AndrewAntoshkin/ui-repair) | Applies deterministic design-system token and component repairs to UI code |
-| [prompt-regress](https://github.com/AndrewAntoshkin/prompt-regress) | Diffs recorded UI-eval runs between prompt versions to catch regressions |
-| [design-system-ai-starter](https://github.com/AndrewAntoshkin/design-system-ai-starter) | Starter kit and CLI for making existing design systems readable by AI agents |
+| [ds-eval](https://github.com/AndrewAntoshkin/ds-eval) | Local benchmark measuring whether AI coding agents actually follow your design system |
+| [prompt-regress](https://github.com/AndrewAntoshkin/prompt-regress) | Catch silent prompt & eval regressions across `ds-eval`, Promptfoo, JSONL & CI PR gates (zero deps) |
+| [figma-to-design-md](https://github.com/AndrewAntoshkin/figma-to-design-md) | CLI exporting Figma variables, styles, and components into Markdown / `DESIGN.md` specs for agents |
+| [ds-lint](https://github.com/AndrewAntoshkin/ds-lint) | Static scanner & auto-fixer catching hardcoded values, suggesting tokens, and gating CI/agent edits |
+| [ds-coverage](https://github.com/AndrewAntoshkin/ds-coverage) | Measures real design-system component adoption, unused exports, and local duplicates in code |
+| [ds-health](https://github.com/AndrewAntoshkin/ds-health) | Live website audit for design-system consistency, near-duplicate colors, and typography drift |
+| [spektr](https://github.com/AndrewAntoshkin/spektr) | Interactive React spec & token overlay — Alt+hover any element to inspect spacing, type, and tokens |
 
 ## Awards
 
