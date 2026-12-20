@@ -20,7 +20,7 @@ A focused suite of tools closing the design-system loop for humans and AI coding
 
 ## Agent Skills
 
-[skills](https://github.com/AndrewAntoshkin/skills) — 13 skills for design-system work with coding agents: tokens, components, states, review, widths, accessibility.
+[skills](https://github.com/AndrewAntoshkin/skills) — 14 skills for design-system work with coding agents: tokens, components, states, motion, review, widths, accessibility.
 
 ```bash
 npx skills add AndrewAntoshkin/skills
