@@ -18,6 +18,14 @@ A focused suite of tools closing the design-system loop for humans and AI coding
 | [ds-health](https://github.com/AndrewAntoshkin/ds-health) | Live website audit for design-system consistency, near-duplicate colors, and typography drift |
 | [spektr](https://github.com/AndrewAntoshkin/spektr) | Interactive React spec & token overlay — Alt+hover any element to inspect spacing, type, and tokens |
 
+## Agent Skills
+
+[skills](https://github.com/AndrewAntoshkin/skills) — 13 skills for design-system work with coding agents: tokens, components, states, review, widths, accessibility.
+
+```bash
+npx skills add AndrewAntoshkin/skills
+```
+
 ## Awards
 
 - **Red Dot** ×2 — Mobile Design & User Experience
