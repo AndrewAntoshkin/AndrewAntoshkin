@@ -12,10 +12,10 @@ A focused suite of tools closing the design-system loop for humans and AI coding
 |---|---|
 | [ds-eval](https://github.com/AndrewAntoshkin/ds-eval) | Local benchmark measuring whether AI coding agents actually follow your design system |
 | [prompt-regress](https://github.com/AndrewAntoshkin/prompt-regress) | Catch silent prompt & eval regressions across `ds-eval`, Promptfoo, JSONL & CI PR gates (zero deps) |
-| [figma-to-design-md](https://github.com/AndrewAntoshkin/figma-to-design-md) | CLI exporting Figma variables, styles, and components into Markdown / `DESIGN.md` specs for agents |
-| [ds-lint](https://github.com/AndrewAntoshkin/ds-lint) | Static scanner & auto-fixer catching hardcoded values, suggesting tokens, and gating CI/agent edits |
-| [ds-coverage](https://github.com/AndrewAntoshkin/ds-coverage) | Measures real design-system component adoption, unused exports, and local duplicates in code |
-| [ds-health](https://github.com/AndrewAntoshkin/ds-health) | Live website audit for design-system consistency, near-duplicate colors, and typography drift |
+| [figma-to-design-md](https://github.com/AndrewAntoshkin/figma-to-design-md) | CLI turning a Figma file into Markdown / `DESIGN.md` specs for agents (token values need Figma Enterprise) |
+| [ds-lint](https://github.com/AndrewAntoshkin/ds-lint) | Scanner for hardcoded values that suggests tokens, fixes exact matches, and gates CI and agent edits |
+| [ds-coverage](https://github.com/AndrewAntoshkin/ds-coverage) | Design-system adoption from imports, unused inventory components, and same-name local duplicates |
+| [ds-health](https://github.com/AndrewAntoshkin/ds-health) | Local tool auditing a public web page for near-duplicate colors and type, spacing, and radius drift |
 | [spektr](https://github.com/AndrewAntoshkin/spektr) | Interactive React spec & token overlay — Alt+hover any element to inspect spacing, type, and tokens |
 
 ## Agent Skills
